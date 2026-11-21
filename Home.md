@@ -24,12 +24,23 @@ Linear algebra and probability show up throughout this group. That's the math re
 
 # Data Science
 **Prerequisites:**
+Basic familiarity with Python, data structures and algorithms, and for the second course, concepts of probability.
 * Data Mining (Elective): [[5502]], [[5512]], [[5522]]
 
 # Formal Methods and Autonomous Systems
 **Prerequisites:**
+First course: a basic knowledge of eigenvalues and eigenvectors of matrices, coupled with an ability to perform matrix-vector multiplication.
+Second course: math equivalent to the first year of studies for STEM majors at a US college, including a basic knowledge in solving and analyzing systems of first-order linear differential equations, along with sets and functions. 
+You'd need differential equations on top of only Calc I, in a breadth requirement where you need a B. It also explains why students rate these courses 4.6 to 4.7 for difficulty. Plan a differential equations refresh before Summer 2 2028.
 * Autonomous Systems (Breadth): [[5834]], [[5844]], [[5854]]
 
 # Computing and Society
 **Prerequisites:**
+No programming or math. The student spreadsheet lists no language. It's reading and writing.
 * Computing, Ethics, and Society (Breadth): [[5214]], [[5224]], [[5234]]
+
+
+Prep Needs:
+1. Summer 2027: algorithms prep courses
+2. Fall 2027: linear algebra and probability
+3. Spring 2028: basic Java and differential equations
