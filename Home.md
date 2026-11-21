@@ -40,7 +40,7 @@ No programming or math. The student spreadsheet lists no language. It's reading 
 * Computing, Ethics, and Society (Breadth): [[5214]], [[5224]], [[5234]]
 
 
-Prep Needs:
+# Prep Needs:
 1. Summer 2027: algorithms prep courses
 2. Fall 2027: linear algebra and probability
 3. Spring 2028: basic Java and differential equations
