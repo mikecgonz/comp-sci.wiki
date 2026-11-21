@@ -1,8 +1,7 @@
 # Theory and Algorithms
+Prerequisites:
+You must understand all concepts covered in Dr. Sankaranarayanan's non-credit Algorithms for Searching, Sorting, and Indexing and Trees and Graphs: Basics courses to succeed, and you must be comfortable with Python programming.
 * Data Structures and Algorithms (Pathway): [[5414]], [[5424]], [[5454]]
-*1 Prerequisites: 
-*** Algorithms for Searching, Sorting and Indexing
-*** Trees and Graphs: Basics
 
 # Systems and Infrastructure
 * Network Systems (Pathway): [[5063]], [[5073]], [[5083]]
