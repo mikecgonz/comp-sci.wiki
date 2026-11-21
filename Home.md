@@ -1,3 +1,5 @@
+Core summary page for University of Colorado - Boulder’s MS in Computer Science program.
+
 # Theory and Algorithms
 **Prerequisites:**
 You must understand all concepts covered in Dr. Sankaranarayanan's non-credit Algorithms for Searching, Sorting, and Indexing and Trees and Graphs: Basics courses to succeed, and you must be comfortable with Python programming. Pick up prep courses before Summer 2 2027.
