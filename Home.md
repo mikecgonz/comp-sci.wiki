@@ -1,5 +1,8 @@
 # Theory and Algorithms
 * Data Structures and Algorithms (Pathway): [[5414]], [[5424]], [[5454]]
+** Prerequisites: 
+*** Algorithms for Searching, Sorting and Indexing
+*** Trees and Graphs: Basics
 
 # Systems and Infrastructure
 * Network Systems (Pathway): [[5063]], [[5073]], [[5083]]
