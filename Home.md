@@ -1,5 +1,5 @@
 # Theory and Algorithms
-* [[Data Structures and Algorithms (Pathway): 5414, 5424, 5454]]
+* Data Structures and Algorithms (Pathway): [[5414]], [[5424]], [[5454]]
 
 # Systems and Infrastructure
 * Network Systems (Pathway): [[5063]], [[5073]], [[5083]]
