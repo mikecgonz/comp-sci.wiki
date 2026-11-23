@@ -87,3 +87,6 @@ for ___ in ___:
         ___ = "11:11:11:11:11:11"
         ___ = "22:22:22:22:22:22”
 ``````
+
+`for p in pkts:`
+That’s for each item in packets.
