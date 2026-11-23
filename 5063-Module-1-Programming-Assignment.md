@@ -52,6 +52,9 @@ This lists the fields an Ethernet header has: destination, source, and type. It'
 
 Now this is the part where it starts getting bad for me. Yeah, this dumps the contents of the second packet. Yup, I see rows that iterate going down in hex format.
 
+Not too bad, though. Look at 0000:
+
+
 # Jupyter box 4
 `# Dump the packet in a nice format`
 `pkt.show()`
