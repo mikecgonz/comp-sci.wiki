@@ -65,7 +65,7 @@ Payload.     60 00...
 `# Dump the packet in a nice format`
 `pkt.show()`
 
-This shows the formatting for the packet in a more readable format.
+This shows the formatting for the packet in a more readable format. It takes the raw bytes and turns into into named fields. So you can see the MAC address here, for example.
 
 # Jupyter box 5
 `# You can manipulate the packet through fields`
@@ -73,6 +73,8 @@ This shows the formatting for the packet in a more readable format.
 `pkt.dst = "11:22:33:44:55:66"`
 
 `pkt.show()`
+
+This changes the destination of the packet to 11:22:33:44:55:66
 
 # Assignment
 `Your task for the graded portion of this lab is to iterate (loop) over all the packets loaded into the pkts array from the first cell and for each packet, ONLY if it includes Ether, change its source address to 11:11:11:11:11:11 and its destination address to 22:22:22:22:22:22. Do not add to or remove packets from the array.`
