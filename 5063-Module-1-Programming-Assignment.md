@@ -28,15 +28,23 @@ The result is true, so there’s an ethernet layer here.
 `layer = pkt.getlayer(0)`
 `print(layer)`
 
+So it’s all starting to come together. We’re looking at line one and seeing what’s being encoded here. You can us pkt.getlayer(0) to see what’s in the outermost layer. That’s why you see the zero; outermost and everything inside it! It’s like a Matroska doll apparently, where getlayer(1) would skip the first item, getlayer(2) would skip the first two items and so on.
+
 `# or, there's a variable within the pkt structure indicating the name of the type`
 `exp = pkt.name`
 `print (exp)`
 
+This just gives you the name of the first layer.
+
 `# You can list all the available protocols - won't, since it's large`
 `#ls()`
 
+If you’re familiar with terminal, ls just lists the directories of your drive. Assuming ls here follows the same concept.
+
 `# Or list the fields in a particular layer`
 `ls(Ether)`
+
+Hm. This returned results for destination, source and type. This is what I’d expect to be encoded in the header. So this is reading the header for the ethernet type in the packet.
 
 # Jupyter box 3
 `# Dump the packet contents in hex`
