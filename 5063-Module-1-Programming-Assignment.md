@@ -98,3 +98,12 @@ If the packet contains ethernet…
         p[Ether].src = "11:11:11:11:11:11"
         p[Ether].dst = "22:22:22:22:22:22"
 ``````
+
+So we end with:
+
+``````
+for p in pkts:
+    if Ether in p:
+        p[Ether].src = "11:11:11:11:11:11"
+        p[Ether].dst = "22:22:22:22:22:22”
+``````
