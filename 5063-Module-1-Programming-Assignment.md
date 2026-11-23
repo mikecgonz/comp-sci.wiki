@@ -54,10 +54,12 @@ Now this is the part where it starts getting bad for me. Yeah, this dumps the co
 
 Not too bad, though. Look at 0000:
 
+``````
 Destination: 33 33 00 00 00 01 
 Source:      00 50 F1 80 00 00 
 Type:        86 DD 
 Payload.     60 00...
+``````
 
 # Jupyter box 4
 `# Dump the packet in a nice format`
