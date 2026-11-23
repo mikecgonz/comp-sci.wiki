@@ -50,9 +50,13 @@ Hm. This returned results for destination, source and type. This is what I’d e
 `# Dump the packet contents in hex`
 `hexdump(pkt)`
 
+Now this is the part where it starts getting bad for me. Yeah, this dumps the contents of the first packet. Yup, I see rows that iterate going down in hex format.
+
 # Jupyter box 4
 `# Dump the packet in a nice format`
 `pkt.show()`
+
+This shows the formatting for the packet in a more readable format.
 
 # Jupyter box 5
 `# You can manipulate the packet through fields`
