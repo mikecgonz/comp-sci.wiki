@@ -89,4 +89,12 @@ for ___ in ___:
 ``````
 
 `for p in pkts:`
-That’s for each item in packets.
+That’s for each item in packets...
+
+`if Ether in p:`
+If the packet contains ethernet…
+
+``````
+        p[Ether].src = "11:11:11:11:11:11"
+        p[Ether].dst = "22:22:22:22:22:22"
+``````
