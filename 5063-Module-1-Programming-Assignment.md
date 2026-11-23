@@ -20,7 +20,7 @@ Since Python is zero indexed, pkts[1] is the second packet in the list and this 
 
 If you didn’t put 2 and 2 together (like I didn’t), you might be wondering “what the hell is ether???”
 
-It’s ethernet. Duh. It’s a bool. Does this packet have an ethernet layer?
+It’s ethernet. Duh. Ether is Scapy's name for the Ethernet layer. Ether in pkt asks whether this packet has one, and the answer is a bool. Does this packet have an ethernet layer?
 
 The result is true, so there’s an ethernet layer here.
 
@@ -28,7 +28,7 @@ The result is true, so there’s an ethernet layer here.
 `layer = pkt.getlayer(0)`
 `print(layer)`
 
-So it’s all starting to come together. We’re looking at line one and seeing what’s being encoded here. You can us pkt.getlayer(0) to see what’s in the outermost layer. That’s why you see the zero; outermost and everything inside it! It’s like a Matroska doll apparently, where getlayer(1) would skip the first item, getlayer(2) would skip the first two items and so on.
+So it’s all starting to come together. We’re looking at layer one of this packet and seeing what’s being encoded here. You can us pkt.getlayer(0) to see what’s in the outermost layer of this packet. That’s why you see the zero; outermost and everything inside it! It’s like a Matroska doll apparently, where getlayer(1) would skip the first item, getlayer(2) would skip the first two items and so on.
 
 `# or, there's a variable within the pkt structure indicating the name of the type`
 `exp = pkt.name`
@@ -44,13 +44,13 @@ If you’re familiar with terminal, ls just lists the directories of your drive.
 `# Or list the fields in a particular layer`
 `ls(Ether)`
 
-Hm. This returned results for destination, source and type. This is what I’d expect to be encoded in the header. So this is reading the header for the ethernet type in the packet.
+This lists the fields an Ethernet header has: destination, source, and type. It's the template, not this packet, which is why the addresses show None. To see this packet's actual values, use ls(pkt) or pkt[Ether].show().
 
 # Jupyter box 3
 `# Dump the packet contents in hex`
 `hexdump(pkt)`
 
-Now this is the part where it starts getting bad for me. Yeah, this dumps the contents of the first packet. Yup, I see rows that iterate going down in hex format.
+Now this is the part where it starts getting bad for me. Yeah, this dumps the contents of the second packet. Yup, I see rows that iterate going down in hex format.
 
 # Jupyter box 4
 `# Dump the packet in a nice format`
