@@ -80,3 +80,10 @@ This changes the destination of the packet to 11:22:33:44:55:66
 `Your task for the graded portion of this lab is to iterate (loop) over all the packets loaded into the pkts array from the first cell and for each packet, ONLY if it includes Ether, change its source address to 11:11:11:11:11:11 and its destination address to 22:22:22:22:22:22. Do not add to or remove packets from the array.`
 
 So, using the “for x in y:” format, I’m just looping through everything and changing source and destination where I see Ether.
+
+``````
+for ___ in ___:
+    if ___ in ___:
+        ___ = "11:11:11:11:11:11"
+        ___ = "22:22:22:22:22:22”
+``````
