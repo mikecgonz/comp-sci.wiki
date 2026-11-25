@@ -56,12 +56,14 @@ def update(self, rt):
    key = rt.pfx_str()
 ``````
 
+### Step 2
 ``````
     # Step 2: if this prefix isn't in the RIB yet, give it an empty list
     if key not in ________:
         self.rib[key] = ________
 ``````
 
+### Step 3
 ``````
     # Step 3: keep every route EXCEPT one from the same neighbor
     new_list = []
@@ -70,6 +72,7 @@ def update(self, rt):
             new_list.append(r)
 ``````
 
+### Step 4
 ``````
     # Step 4: add the new route, then save the list back into the RIB
     new_list.append(________)
