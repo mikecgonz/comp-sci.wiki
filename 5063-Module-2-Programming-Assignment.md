@@ -111,5 +111,41 @@ def withdraw(self, rt):
         ________
 ``````
 
+You can steal the k key line from the last function. For the command, just use return. 
+
+``````
+def withdraw(self, rt):
+   key = rt.pfx_str()
+   if key not in self.rib:
+        return
+``````
+
+### Step 2
+``````
+    new_list = []
+    for r in self.rib[key]:
+        if r.neighbor != ________:
+            new_list.append(r)
+
+    if len(new_list) == 0:
+        del ________
+    else:
+        self.rib[key] = ________
+``````
+
+Stealing a lot from update, but the delete is new. If the new_list brings back a 0 length, delete that key, otherwise new_list.
+
+``````
+
+    new_list = []
+    for r in self.rib[key]:
+        if r.neighbor != rt.neighbor:
+            new_list.append(r)
+
+    if len(new_list) == 0:
+        del self.rib[key]
+    else:
+        self.rib[key] = new_list
+``````
 
 ## next_hop
