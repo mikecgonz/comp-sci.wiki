@@ -18,6 +18,21 @@ There are test cases provided as well (in the function test_cases()) - those are
 This is way more complex than the last lab. There are four main pieces to it:
 
 ## How the RIB is stored
+
+``````
+rib = {
+  "10.0.0.0/24": [ Route from 1.1.1.1 (path [3,4,5]),
+                   Route from 2.2.2.2 (path [1,2]) ],
+  "10.0.0.0/22": [ Route from 2.2.2.2 (path [4,5,7,8]) ],
+}
+``````
+The class defines the structure.
+* Prefix: 10.0.0.0
+* Prefix_len: 24
+* “- ASPATH: “ string
+* Path: 
+* Neighbor: 
+
 ## update
 ## withdraw
 ## next_hop
