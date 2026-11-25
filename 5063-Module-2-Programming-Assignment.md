@@ -78,6 +78,15 @@ if key not in self.rib:
             new_list.append(r)
 ``````
 
+Here, you need to look where the neighbor for the original route (r) doesn’t match the new route (rt) and append to the new list.
+
+``````
+new_list = []
+for r in self.rib[key]:
+    if r.neighbor != rt.neighbor:
+        new_list.append(r)
+``````
+
 ### Step 4
 ``````
     # Step 4: add the new route, then save the list back into the RIB
