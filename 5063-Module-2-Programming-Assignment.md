@@ -63,6 +63,12 @@ def update(self, rt):
         self.rib[key] = ________
 ``````
 
+If there’s nothing from the rib here and you don’t want to kick back an error, you look in the self.rib and add its key.
+``````
+if key not in self.rib:
+    self.rib[key] = []
+``````
+
 ### Step 3
 ``````
     # Step 3: keep every route EXCEPT one from the same neighbor
