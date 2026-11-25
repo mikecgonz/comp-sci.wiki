@@ -36,8 +36,16 @@ The class defines the structure.
 ## update
 For this one, you need to define the update function to get the RIB to reflect what the neighbor told you about the prefix.
 ``````
-def update(self, rt:
+def update(self, rt):
 ``````
 
+You want to be able to do something like this to update a route:
+
+`rtr.update(Route("2.2.2.2", "10.0.0.0", 24, [1, 22, 33, 44]))`
+
+``````
+def update (self, rt):
+   
+   where 
 ## withdraw
 ## next_hop
