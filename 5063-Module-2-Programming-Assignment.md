@@ -100,4 +100,16 @@ On the new list, you append to rt (the new one), key to new list.
     self.rib[key] = new_list
 ``````
 ## withdraw
+
+### Step 1
+
+``````
+def withdraw(self, rt):
+    key = ________
+
+    if key not in self.rib:
+        ________
+``````
+
+
 ## next_hop
