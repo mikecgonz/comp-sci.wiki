@@ -43,10 +43,38 @@ You want to be able to do something like this to update a route:
 
 `rtr.update(Route("2.2.2.2", "10.0.0.0", 24, [1, 22, 33, 44]))`
 
+### Step 1
 ``````
-def update (self, rt):
-   
-   where 
+def update(self, rt):
+    # Step 1: get this route's key, e.g. "10.0.0.0/24"
+    key = ________
 ``````
+
+It looks like the string we need is pix_str for the rt, sooo…
+``````
+def update(self, rt):
+   key = rt.pfx_str()
+``````
+
+``````
+    # Step 2: if this prefix isn't in the RIB yet, give it an empty list
+    if key not in ________:
+        self.rib[key] = ________
+``````
+
+``````
+    # Step 3: keep every route EXCEPT one from the same neighbor
+    new_list = []
+    for r in self.rib[key]:
+        if r.neighbor != ________:
+            new_list.append(r)
+``````
+
+``````
+    # Step 4: add the new route, then save the list back into the RIB
+    new_list.append(________)
+    self.rib[key] = ________
+``````
+
 ## withdraw
 ## next_hop
