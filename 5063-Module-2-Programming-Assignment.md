@@ -34,5 +34,10 @@ The class defines the structure.
 * Neighbor: 
 
 ## update
+For this one, you need to define the update function to get the RIB to reflect what the neighbor told you about the prefix.
+``````
+def update(self, rt:
+``````
+
 ## withdraw
 ## next_hop
