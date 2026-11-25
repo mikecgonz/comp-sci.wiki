@@ -1,0 +1,14 @@
+# Instructions
+
+For this assignment you'll be creating a simulation for a simple Router like BGP.
+
+There will be a python class Router that you will need to implement the following functions:
+
+update(Route r) - for the case when a router received a route advertisement (which can be a new one, or an update the function needs to store the route in the RIB).
+withdraw(Route r) - for the case when a router receives a route withdraw message.  The function needs to delete the route in the RIB 
+nexthop(string ipaddr) - given ipaddr in a.b.c.d format as a string (e.g., "10.1.2.3"), perform a longest prefix match in the RIB.  Select the best route among multiple routes for that prefix by path length.  if same length, return either.
+Note: the RIB is the routing information base, which stores all of the routes received.  A given prefix can have multiple routes (next hops), and an IP address may match more than one entry in the RIB - which is where longest prefix matching comes in.
+
+Provided for you is bgpLikeSim.py.  In it, there are instructions on code you need to write.
+
+There are test cases provided as well (in the function test_cases()) - those are the exact ones that will be used for grading.  
