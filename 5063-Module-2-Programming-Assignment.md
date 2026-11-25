@@ -94,5 +94,10 @@ for r in self.rib[key]:
     self.rib[key] = ________
 ``````
 
+On the new list, you append to rt (the new one), key to new list.
+``````
+    new_list.append(rt)
+    self.rib[key] = new_list
+``````
 ## withdraw
 ## next_hop
