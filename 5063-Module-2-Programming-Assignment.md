@@ -12,3 +12,12 @@ Note: the RIB is the routing information base, which stores all of the routes re
 Provided for you is bgpLikeSim.py.  In it, there are instructions on code you need to write.
 
 There are test cases provided as well (in the function test_cases()) - those are the exact ones that will be used for grading.  
+
+# My Notes
+
+This is way more complex than the last lab. There are four main pieces to it:
+
+## How the RIB is stored
+## update
+## withdraw
+## next_hop
