@@ -164,3 +164,45 @@ def next_hop(self, ipaddr):
     retval = None
     ip_bin = self.convertToBinaryString(ipaddr)
 ``````
+
+### Step 2
+``````
+    best_len = -1
+    best_routes = None
+
+    for pfx in self.rib:
+        routes = self.rib[pfx]
+        first = routes[0]
+        plen = first.________
+        pfx_bin = self.convertToBinaryString(first.________)
+``````
+
+The p length is prefix_len and the binary string is the IP address.
+
+``````
+    best_len = -1
+    best_routes = None
+
+    for pfx in self.rib:
+        routes = self.rib[pfx]
+        first = routes[0]
+        plen = first.prefix_len
+        pfx_bin = self.convertToBinaryString(first.prefix)
+``````
+
+Step 3
+``````
+        if ip_bin[:plen] == pfx_bin[:plen]:
+            if plen > ________:
+                best_len = ________
+                best_routes = ________
+``````
+
+If p length is more than the best length, make p len the new best length. Then set routes as the best_routes
+
+``````
+        if ip_bin[:plen] == pfx_bin[:plen]:
+            if plen > best_len:
+                best_len = plen
+                best_routes = routes
+``````
