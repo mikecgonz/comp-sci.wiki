@@ -149,3 +149,18 @@ Stealing a lot from update, but the delete is new. If the new_list brings back a
 ``````
 
 ## next_hop
+
+### Step 1
+``````
+def next_hop(self, ipaddr):
+    retval = None
+    ip_bin = ________
+``````
+
+Hm. I honestly couldn’t get the one below. I’m not familiar with this helper at all.
+
+``````
+def next_hop(self, ipaddr):
+    retval = None
+    ip_bin = self.convertToBinaryString(ipaddr)
+``````
