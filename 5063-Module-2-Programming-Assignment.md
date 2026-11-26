@@ -190,7 +190,7 @@ The p length is prefix_len and the binary string is the IP address.
         pfx_bin = self.convertToBinaryString(first.prefix)
 ``````
 
-Step 3
+### Step 3
 ``````
         if ip_bin[:plen] == pfx_bin[:plen]:
             if plen > ________:
@@ -205,4 +205,29 @@ If p length is more than the best length, make p len the new best length. Then s
             if plen > best_len:
                 best_len = plen
                 best_routes = routes
+``````
+
+#### Step 4
+``````
+     if best_routes == None:
+        return ________
+
+    best = best_routes[0]
+    for r in best_routes:
+        if len(r.path) < len(________.path):
+            best = ________
+
+    return best.________
+``````
+
+``````
+     if best_routes == None:
+        return ________
+
+    best = best_routes[0]
+    for r in best_routes:
+        if len(r.path) < len(________.path):
+            best = ________
+
+    return best.________
 ``````
