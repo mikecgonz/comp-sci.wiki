@@ -76,7 +76,7 @@ No programming or math. The student spreadsheet lists no language. It's reading 
 | May 3, 2027 | Jun 25, 2027 | [[CU Boulder: Trees and Graphs: Basics]] and [[Data Structures the Fun Way]] | [[5414]] |
 | May 3, 2027 | Jun 25, 2027 | [[CU Boulder: Probability Foundations for Data Science and AI]] and [[Bayesian Statistics the Fun Way]] | [[5512]], ML/AI |
 | Jun 28, 2027 | Oct 15, 2027 | [[DeepLearning.AI: Linear Algebra for Machine Learning and Data Science]], [[DeepLearning.AI: Calculus for Machine Learning and Data Science]], and [[Math for Deep Learning]] | [[5622]], [[5834]] |
-| Aug 23, 2027 | Dec 10, 2027 | [[UC San Diego and Duke: Object Oriented Programming in Java Specialization]] (courses 1–3), then optional [[CU Boulder: Object-Oriented Analysis and Design]] | [[5008]] |
+| Aug 23, 2027 | Dec 10, 2027 | [[UC San Diego: Object Oriented Programming in Java Specialization]] (courses 1–3), then optional [[CU Boulder: Object-Oriented Analysis and Design]] | [[5008]] |
 | Oct 18, 2027 | Apr 28, 2028 | [[The Art of Machine Learning]] | [[5622]], [[5632]] |
 | Jan 10, 2028 | Mar 3, 2028 | [[UC San Diego: Data Structures and Performance]] (Java specialization course 4) | [[5018]], [[5028]] |
 | Mar 6, 2028 | Apr 28, 2028 | [[Deep Learning: A Visual Approach]] | [[5642]] |
