@@ -68,11 +68,19 @@ No programming or math. The student spreadsheet lists no language. It's reading 
 # Prep Needs
 | Start | Finish by | Prep | For |
 |---|---|---|---|
-| Dec 14, 2026 | Jan 11, 2027 | [[Prep - Linux Environment]] | [[5073]] |
-| Dec 14, 2026 | Dec 27, 2026 | [[Prep - Trigonometry]], [[Prep - Exponents and Logs]] | [[5112]], general math |
-| Mar 8, 2027 | Apr 30, 2027 | [[Prep - Algorithms for Searching, Sorting, and Indexing]] | [[5414]] |
-| May 3, 2027 | Jun 25, 2027 | [[Prep - Trees and Graphs Basics]], [[Prep - Probability]] | [[5414]], [[5512]], ML/AI |
-| Jun 28, 2027 | Oct 15, 2027 | [[Prep - Imperial Mathematics for Machine Learning]] | [[5622]] |
-| Aug 23, 2027 | Dec 10, 2027 | [[Prep - Basic Java]] (then optional [[Prep - Object-Oriented Analysis and Design]]) | [[5008]] |
-| Jan 10, 2028 | Mar 3, 2028 | [[Prep - Intermediate Java]] | [[5018]], [[5028]] |
-| Mar 6, 2028 | Jun 23, 2028 | [[Prep - Differential Equations]] | [[5834]] |
+| Dec 14, 2026 | Jan 11, 2027 | [[IBM: Hands-on Introduction to Linux Commands and Shell Scripting]] and [[The Linux Command Line]] | [[5073]] |
+| Dec 14, 2026 | Dec 27, 2026 | [[Johns Hopkins: Calculus through Data and Modeling: Precalculus Review]] | [[5112]], general math |
+| Feb 1, 2027 | Feb 12, 2027 | [[The Book of Kubernetes]] (networking chapters) | [[5073]] Week 5, [[5083]] |
+| Mar 8, 2027 | Mar 31, 2027 | [[University of Michigan: Python Classes and Inheritance]] and [[Object-Oriented Python]] | OOP foundation for [[5414]], Java, [[5008]] |
+| Mar 8, 2027 | Apr 30, 2027 | [[CU Boulder: Algorithms for Searching, Sorting, and Indexing]] and [[Algorithmic Thinking]] | [[5414]] |
+| May 3, 2027 | Jun 25, 2027 | [[CU Boulder: Trees and Graphs: Basics]] and [[Data Structures the Fun Way]] | [[5414]] |
+| May 3, 2027 | Jun 25, 2027 | [[CU Boulder: Probability Foundations for Data Science and AI]] and [[Bayesian Statistics the Fun Way]] | [[5512]], ML/AI |
+| Jun 28, 2027 | Oct 15, 2027 | [[DeepLearning.AI: Linear Algebra for Machine Learning and Data Science]], [[DeepLearning.AI: Calculus for Machine Learning and Data Science]], and [[Math for Deep Learning]] | [[5622]], [[5834]] |
+| Aug 23, 2027 | Dec 10, 2027 | [[UC San Diego and Duke: Object Oriented Programming in Java Specialization]] (courses 1–3), then optional [[CU Boulder: Object-Oriented Analysis and Design]] | [[5008]] |
+| Oct 18, 2027 | Apr 28, 2028 | [[The Art of Machine Learning]] | [[5622]], [[5632]] |
+| Jan 10, 2028 | Mar 3, 2028 | [[UC San Diego: Data Structures and Performance]] (Java specialization course 4) | [[5018]], [[5028]] |
+| Mar 6, 2028 | Apr 28, 2028 | [[Deep Learning: A Visual Approach]] | [[5642]] |
+| Mar 6, 2028 | Jun 23, 2028 | [[HKUST: Differential Equations for Engineers]] | [[5834]] |
+
+**Accounts:** CU Boulder prep courses go in the CU-linked Coursera account (free). Everything else goes in the personal Coursera Plus account.
+**Top three books:** [[The Linux Command Line]], [[Object-Oriented Python]], [[Math for Deep Learning]].
