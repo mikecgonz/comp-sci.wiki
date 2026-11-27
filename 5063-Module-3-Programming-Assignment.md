@@ -211,3 +211,18 @@ if __name__ == '__main__':
    print("Max: " + str(maxBytesInFlight))
    print()
 ``````
+
+For payload length, you need to just grab the length for the IP and back off the ip and tcp header lengths:
+
+`````` python
+def get_payload_len(p):
+   payload_len = 0
+
+   ip_total   = p[IP].len
+   ip_header  = p[IP].ihl * 4
+   tcp_header = p[TCP].dataofs * 4
+
+   payload_len = ip_total - ip_header - tcp_header
+
+   return payload_len
+``````
