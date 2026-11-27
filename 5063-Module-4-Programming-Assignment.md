@@ -42,3 +42,14 @@ def server_program():
     server_socket.listen(5)
 ``````
 
+`````` python
+    while True:
+        conn, address = server_socket.accept()
+        try:
+            msg = recv_message(conn)
+            retval = make_call(msg)
+            send_message(conn, {"status": "OK", "response": retval})
+        except Exception:
+            send_message(conn, {"status": "ERROR"})
+        conn.close()
+``````
