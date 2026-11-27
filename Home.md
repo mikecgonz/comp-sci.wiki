@@ -78,7 +78,7 @@ No programming or math. The student spreadsheet lists no language. It's reading 
 | Jun 28, 2027 | Oct 15, 2027 | [[DeepLearning.AI: Linear Algebra for Machine Learning and Data Science]], [[DeepLearning.AI: Calculus for Machine Learning and Data Science]], and [[Math for Deep Learning]] | [[5622]], [[5834]] |
 | Aug 23, 2027 | Dec 10, 2027 | [[UC San Diego: Object Oriented Programming in Java Specialization]] (courses 1–3), then optional [[CU Boulder: Object-Oriented Analysis and Design]] | [[5008]] |
 | Oct 18, 2027 | Apr 28, 2028 | [[The Art of Machine Learning]] | [[5622]], [[5632]] |
-| Jan 10, 2028 | Mar 3, 2028 | [[UC San Diego: Data Structures and Performance]] (Java specialization course 4) | [[5018]], [[5028]] |
+| Jan 10, 2028 | Mar 3, 2028 | [[UC San Diego: Object Oriented Programming in Java Specialization]] (Java specialization course 4) | [[5018]], [[5028]] |
 | Mar 6, 2028 | Apr 28, 2028 | [[Deep Learning: A Visual Approach]] | [[5642]] |
 | Mar 6, 2028 | Jun 23, 2028 | [[HKUST: Differential Equations for Engineers]] | [[5834]] |
 
