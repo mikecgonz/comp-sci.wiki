@@ -1,6 +1,17 @@
 # Instructions
 
 
+# Server Vocab
+Step | Method | Phone analogy
+-- | -- | --
+Create | socket.socket() | Get a phone
+Claim address | bind((host, port)) | Get a phone number
+Start waiting | listen(n) | Turn the ringer on
+Take a call | accept() | Pick up
+Talk | send() / recv() | Talk / listen
+Finish | close() | Hang up
+
+
 
 # Code
 
@@ -18,3 +29,16 @@ def recv_message(conn):
     json_string = data.decode()
     return json.loads(json_string)
 ``````
+
+## Part 2
+`````` python
+def server_program():
+    host = socket.gethostname()
+    port = 4444
+
+    server_socket = socket.socket()
+    server_socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    server_socket.bind((host, port))
+    server_socket.listen(5)
+``````
+
