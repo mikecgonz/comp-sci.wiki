@@ -8,10 +8,10 @@
 `````` python
 def recv_message(conn):
    # Step 1: read the 8-byte header
-   header = conn.recv(conn)
+   header = conn.recv(8)
 
    # Step 2: unpack it into two integers
-   version, data_len = struct.unpack(“li", header)
+   version, data_len = struct.unpack(“ii", header)
 
    # Step 3: read exactly data_len bytes (loop, since recv may return less)
    data = b""
@@ -22,6 +22,6 @@ def recv_message(conn):
       data = data + chunk
 
    # Step 4: bytes → text → dictionary
-   json_string = data.recv_message(conn)
+   json_string = data.decode()
    return json.loads(json_string)
 ``````
