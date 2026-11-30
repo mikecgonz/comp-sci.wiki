@@ -4,7 +4,7 @@ Core summary page for University of Colorado Boulder's MS in Computer Science pr
 
 - **Started:** Fall 2 2026 (Nov 22 – Dec 11) with [[5063]]. Complete, A (97.94%).
 - **Pathway complete:** end of Spring 1 2027 (Mar 5) → admission expected ~mid-March 2027. If 5073 and 5083 can't be taken together, 5083 moves to Spring 2 and admission slips to ~May 2027.
-- **Planned finish:** Fall 2 2028 (Dec 8, 2028), 30 of 30 credits (24 CSCA + 3 breadth-adjacent outside elective credits; 3 of 6 allowed outside credits used)
+- **Planned finish:** Fall 2 2028 (Dec 8, 2028), 30 of 30 credits (27 CSCA + 3 breadth-adjacent outside elective credits; 3 of 6 allowed outside credits used)
 - **Pace:** 3 courses in lighter sessions, 2 in heavier ones (Algorithms, Autonomous Systems), 1 at the end
 - **Funding:** FY27 = 10 courses, FY28 = 15, FY29 = 5. Reimbursement counts by course end date.
 - **Certificate:** AI Graduate Certificate, automatic once requirements are met (18 eligible credits in plan; 12 needed)
