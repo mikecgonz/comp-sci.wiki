@@ -1,24 +1,27 @@
 Core summary page for University of Colorado Boulder's MS in Computer Science program.
 
-# Timeline at a Glance
-* Enrolled: Fall 2 2026 (Nov 22 – Dec 11) in [[5063]]
-* Pathway complete: end of Spring 1 2027 (Mar 5) → admission expected ~mid-March 2027
-* Planned finish: Fall 2 2028 (Dec 8, 2028), 30 of 30 credits
-* Pace: 3 courses in lighter sessions, 2 in heavier ones (Algorithms, Autonomous Systems), 1 at the end
-* Funding: FY27 = 10 courses, FY28 = 15, FY29 = 5. Reimbursement counts by course end date.
+## Timeline at a Glance
+
+- **Started:** Fall 2 2026 (Nov 22 – Dec 11) with [[5063]]. Complete, A (97.94%).
+- **Pathway complete:** end of Spring 1 2027 (Mar 5) → admission expected ~mid-March 2027. If 5073 and 5083 can't be taken together, 5083 moves to Spring 2 and admission slips to ~May 2027.
+- **Planned finish:** Fall 2 2028 (Dec 8, 2028), 30 of 30 credits (24 CSCA + 3 breadth-adjacent outside elective credits; 3 of 6 allowed outside credits used)
+- **Pace:** 3 courses in lighter sessions, 2 in heavier ones (Algorithms, Autonomous Systems), 1 at the end
+- **Funding:** FY27 = 10 courses, FY28 = 15, FY29 = 5. Reimbursement counts by course end date.
+- **Certificate:** AI Graduate Certificate, automatic once requirements are met (18 eligible credits in plan; 12 needed)
+- **Proctored finals:** book the slot at enrollment. HonorLock for 5502 (Su1 '27) and 5512 (Su2 '27); ProctorU for APPA 5001 (Sp1 '28), 5002 (Sp2 '28), 5003 (Su1 '28)
 
 | Session | Courses |
 |---|---|
-| Fall 2 2026 | [[5063]] |
+| Fall 2 2026 | [[5063]] ✓ |
 | Spring 1 2027 | [[5073]], [[5083]], [[5112]] |
 | Spring 2 2027 | [[5122]], [[5214]], [[5224]] |
 | Summer 1 2027 | [[5132]], [[5234]], [[5502]] |
 | Summer 2 2027 | [[5414]], [[5512]] |
 | Fall 1 2027 | [[5424]], [[5522]] |
 | Fall 2 2027 | [[5454]], [[5622]] |
-| Spring 1 2028 | [[5632]], [[5002]], [[5008]] |
-| Spring 2 2028 | [[5642]], [[5012]], [[5018]] |
-| Summer 1 2028 | [[5022]], [[5028]], [[5902]] |
+| Spring 1 2028 | [[5632]], [[5002]], [[APPA 5001]] |
+| Spring 2 2028 | [[5642]], [[5012]], [[APPA 5002]] |
+| Summer 1 2028 | [[5022]], [[APPA 5003]], [[5902]] |
 | Summer 2 2028 | [[5834]], [[5912]] |
 | Fall 1 2028 | [[5844]], [[5922]] |
 | Fall 2 2028 | [[5854]] |
