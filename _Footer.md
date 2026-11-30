@@ -1,7 +1,7 @@
 | Specialization | Course | Course | Course |
 | - | - | - | - |
 Data Structures and Algorithms	|	[[5414]] | [[5424]] | [[5434]] 
-Network Systems		|	[[5063]] | [[5073]] | [[5083]] 
+Network Systems		|	[[5063]] 💯 | [[5073]] | [[5083]] 
 Foundations of Probability and Statistics (APPA) |	[[5001]] | [[5002]] | [[5003]]
 Machine Learning |		       	[[5622]] | [[5632]] | [[5642]]
 Introduction to AI	|		[[5002]] | [[5012]] | [[5022]]
