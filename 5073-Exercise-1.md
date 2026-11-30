@@ -13,11 +13,13 @@ A Vagrantfile is provided that will create a Ubuntu 22.04 VM, and install the ne
 This was tested using vagrant VirtualBox running on Windows 11.
 
 `````` vagrant up ``````
+
 Configure your ssh client with the following. I use [MobaXterm](https://mobaxterm.mobatek.net/). Hostname/IP address: 127.0.0.1 Port number: 2222 Username: vagrant Private Key: <path/to/private_key> Note: you’ll want x11 forwarding on
 
 To get the location of the private key:
 
-vagrant ssh-config
+`````` vagrant ssh-config ``````
+
 When you want to stop the VM, you can either run vagrant suspend to save the state so you can resume it later with vagrant up, or vagrant halt to shut the VM down.
 
 ## Module 1 demos (demo1, demo2, demo3)
