@@ -23,46 +23,40 @@ Core summary page for University of Colorado Boulder's MS in Computer Science pr
 | Fall 1 2028 | [[5844]], [[5922]] |
 | Fall 2 2028 | [[5854]] |
 
-# Theory and Algorithms
-**Prerequisites:**
-You must understand all concepts covered in Dr. Sankaranarayanan's non-credit [[Prep - Algorithms for Searching, Sorting, and Indexing]] and [[Prep - Trees and Graphs Basics]] courses to succeed, and you must be comfortable with Python programming. Finish both before Summer 2 2027 (Jun 28).
+## Theory and Algorithms
+Prerequisites: You must understand all concepts covered in Dr. Sankaranarayanan's non-credit [[Prep - Algorithms for Searching, Sorting, and Indexing]] and [[Prep - Trees and Graphs Basics]] courses to succeed, and you must be comfortable with Python programming. Finish both before Summer 2 2027 (Jun 28). These are prep only: DTSA 5501 and 5502 are excluded from MS-CS credit.
+
 * Data Structures and Algorithms (Pathway): [[5414]] (Su2 '27), [[5424]] (F1 '27), [[5454]] (F2 '27)
 
-# Systems and Infrastructure
-**Prerequisites:**
-Network Systems: basic Python, math through college algebra, plus Linux and VS Code. Set up a [[Prep - Linux Environment]] over the Dec 2026 break, before [[5073]].
-Software Architecture for Big Data: the first course requires basic to intermediate Java/Kotlin and expects software engineering or big data experience. The second course requires intermediate to advanced experience with Java/Kotlin, Python. Do [[Prep - Basic Java]] in fall 2027 and [[Prep - Intermediate Java]] in Spring 1 2028. [[Prep - Object-Oriented Analysis and Design]] is optional design theory to take after basic Java.
-* Network Systems (Pathway): [[5063]] (F2 '26), [[5073]] (Sp1 '27), [[5083]] (Sp1 '27)
-* Software Architecture for Big Data (Elective): [[5008]] (Sp1 '28), [[5018]] (Sp2 '28), [[5028]] (Su1 '28)
+## Systems and Infrastructure
+Prerequisites: Network Systems: basic Python, math through college algebra, plus Linux and VS Code. [[Prep - Linux Environment]]: Vagrant + VirtualBox VM on the Intel Mac, set up the week of Nov 30, 2026. One VM covers 5073 Weeks 1–3. Working ahead in the 5073 open version (CU-linked account) through the Dec 2026 break.
 
-# Artificial Intelligence and Machine Learning
-**Prerequisites:**
-Machine Learning: basic to intermediate Python and Jupyter Notebook, plus basic probability and statistics and linear algebra.
-Introduction to AI: basic experience with Python; Windows or Mac, Linux, VS Code.
-Reinforcement Learning: CU lists prior knowledge as TBD. The content is Markov decision processes and probability, so assume the same background as ML.
-Generative AI: no programming; basic to intermediate linear algebra, trigonometry, vectors and matrices. [[Prep - Trigonometry]] and [[Prep - Exponents and Logs]] over the Dec 2026 break cover the trig before [[5112]].
-Linear algebra and probability show up throughout this group. Do [[Prep - Probability]] in Summer 1 2027 and [[Prep - Imperial Mathematics for Machine Learning]] from Jun 28 to Oct 15, 2027, before [[5622]].
+* Network Systems (Pathway): [[5063]] (F2 '26), [[5073]] (Sp1 '27), [[5083]] (Sp1 '27)
+
+## Artificial Intelligence and Machine Learning
+Prerequisites: Machine Learning: basic to intermediate Python and Jupyter Notebook, plus basic probability and statistics and linear algebra. Introduction to AI: basic experience with Python; Windows or Mac, Linux, VS Code. Reinforcement Learning: CU lists prior knowledge as TBD. The content is Markov decision processes and probability, so assume the same background as ML; [[APPA 5002]] (Markov chains, Sp2 '28) lands right before [[5902]]. Generative AI: no programming; CU lists basic to intermediate linear algebra, trigonometry, vectors and matrices, but the Sept 2026 redesign is conceptual. [[Prep - Trigonometry]] and [[Prep - Exponents and Logs]] are optional quick refreshers. Listening to the [[5112]] open version on the phone over Dec 2026 (CU-linked account). Linear algebra and probability show up throughout this group. Do the [[APPA 5001]] open version from May 3 to Jun 25, 2027, and [[DeepLearning.AI: Linear Algebra for Machine Learning and Data Science]] and [[DeepLearning.AI: Calculus for Machine Learning and Data Science]] from Jun 28 to Oct 15, 2027, before [[5622]]. Supporting OOP prep: [[Prep - Python Classes and Inheritance]] in Mar 2027; optional [[Fluent Python]] in fall 2027.
+
 * Machine Learning (Breadth): [[5622]] (F2 '27), [[5632]] (Sp1 '28), [[5642]] (Sp2 '28)
 * Introduction to AI (Elective): [[5002]] (Sp1 '28), [[5012]] (Sp2 '28), [[5022]] (Su1 '28)
 * Reinforcement Learning (Elective): [[5902]] (Su1 '28), [[5912]] (Su2 '28), [[5922]] (F1 '28)
 * Generative AI (Elective): [[5112]] (Sp1 '27), [[5122]] (Sp2 '27), [[5132]] (Su1 '27)
 
-# Data Science
-**Prerequisites:**
-Basic familiarity with Python, data structures and algorithms, and for the second course, concepts of probability. [[Prep - Probability]] in Summer 1 2027 lands right before [[5512]].
-* Data Mining (Elective): [[5502]] (Su1 '27), [[5512]] (Su2 '27), [[5522]] (F1 '27)
+AI Graduate Certificate: requires three full specializations plus two courses (12 credits), including at least one ethics credit. This plan has 18 eligible credits (Ethics, GenAI, ML, Intro to AI, RL, Autonomous Systems). Listed as a target on the application; MS-CS students earn it automatically once requirements are met.
 
-# Formal Methods and Autonomous Systems
-**Prerequisites:**
-First course: a basic knowledge of eigenvalues and eigenvectors of matrices, coupled with an ability to perform matrix-vector multiplication.
-Second course: math equivalent to the first year of studies for STEM majors at a US college, including a basic knowledge in solving and analyzing systems of first-order linear differential equations, along with sets and functions.
-Third course: same background, plus linear temporal logic and automata taught in the course. AI use is "Limited" on all assessments, and the final allows one submission.
-You'd need differential equations on top of only Calc I, in a breadth requirement where you need a B. It also explains why students rate these courses 4.6 to 4.7 for difficulty. Do [[Prep - Differential Equations]] from Mar 6 to Jun 23, 2028, before [[5834]] starts Jun 26, 2028.
+## Data Science
+Prerequisites: Data Mining: basic familiarity with Python, data structures and algorithms, and for the second course, concepts of probability. The [[APPA 5001]] head start (May 3 to Jun 25, 2027) lands right before [[5512]]. 5502 and 5512 finals are proctored on HonorLock; book the slot at enrollment. Probability and Statistics: outside elective (counts toward the 6-credit outside limit; C or better). [[APPA 5002]] and [[APPA 5003]] list intro R programming. Do R basics plus a skim of [[The Art of Machine Learning]] from Jan 10 to Mar 3, 2028. All three finals are proctored on ProctorU (22%, 15%, and 20% of the grade); book the slot at enrollment.
+
+* Data Mining (Elective): [[5502]] (Su1 '27), [[5512]] (Su2 '27), [[5522]] (F1 '27)
+* Probability and Statistics (Outside Elective): [[APPA 5001]] (Sp1 '28), [[APPA 5002]] (Sp2 '28), [[APPA 5003]] (Su1 '28)
+
+## Formal Methods and Autonomous Systems
+Prerequisites: First course: a basic knowledge of eigenvalues and eigenvectors of matrices, coupled with an ability to perform matrix-vector multiplication. Second course: math equivalent to the first year of studies for STEM majors at a US college, including a basic knowledge in solving and analyzing systems of first-order linear differential equations, along with sets and functions. Third course: same background, plus linear temporal logic and automata taught in the course. AI use is "Limited" on all assessments, and the final allows one submission. You'd need differential equations on top of only Calc I, in a breadth requirement where you need a B. It also explains why students rate these courses 4.6 to 4.7 for difficulty. The DeepLearning.AI linear algebra prep (2027) covers the eigenvalue background. Do [[Prep - Differential Equations]] from Mar 6 to Jun 23, 2028, before [[5834]] starts Jun 26, 2028.
+
 * Autonomous Systems (Breadth): [[5834]] (Su2 '28), [[5844]] (F1 '28), [[5854]] (F2 '28)
 
-# Computing and Society
-**Prerequisites:**
-No programming or math. The student spreadsheet lists no language. It's reading and writing.
+## Computing and Society
+Prerequisites: No programming or math. The student spreadsheet lists no language. It's reading and writing.
+
 * Computing, Ethics, and Society (Breadth): [[5214]] (Sp2 '27), [[5224]] (Sp2 '27), [[5234]] (Su1 '27)
 
 # Prep Needs
