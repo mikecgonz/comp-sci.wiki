@@ -66,21 +66,21 @@ No programming or math. The student spreadsheet lists no language. It's reading 
 * Computing, Ethics, and Society (Breadth): [[5214]] (Sp2 '27), [[5224]] (Sp2 '27), [[5234]] (Su1 '27)
 
 # Prep Needs
+# Prep Needs
+
 | Start | Finish by | Prep | For |
 |---|---|---|---|
-| Dec 14, 2026 | Jan 11, 2027 | [[IBM: Hands-on Introduction to Linux Commands and Shell Scripting]] and [[The Linux Command Line]] | [[5073]] |
-| Dec 14, 2026 | Dec 27, 2026 | [[Johns Hopkins: Calculus through Data and Modeling: Precalculus Review]] | [[5112]], general math |
-| Feb 1, 2027 | Feb 12, 2027 | [[The Book of Kubernetes]] (networking chapters) | [[5073]] Week 5, [[5083]] |
-| Mar 8, 2027 | Mar 31, 2027 | [[University of Michigan: Python Classes and Inheritance]] and [[Object-Oriented Python]] | OOP foundation for [[5414]], Java, [[5008]] |
-| Mar 8, 2027 | Apr 30, 2027 | [[CU Boulder: Algorithms for Searching, Sorting, and Indexing]] and [[Algorithmic Thinking]] | [[5414]] |
-| May 3, 2027 | Jun 25, 2027 | [[CU Boulder: Trees and Graphs: Basics]] and [[Data Structures the Fun Way]] | [[5414]] |
-| May 3, 2027 | Jun 25, 2027 | [[CU Boulder: Probability Foundations for Data Science and AI]] and [[Bayesian Statistics the Fun Way]] | [[5512]], ML/AI |
-| Jun 28, 2027 | Oct 15, 2027 | [[DeepLearning.AI: Linear Algebra for Machine Learning and Data Science]], [[DeepLearning.AI: Calculus for Machine Learning and Data Science]], and [[Math for Deep Learning]] | [[5622]], [[5834]] |
-| Aug 23, 2027 | Dec 10, 2027 | [[UC San Diego: Object Oriented Programming in Java Specialization]] (courses 1–3), then optional [[CU Boulder: Object-Oriented Analysis and Design]] | [[5008]] |
-| Oct 18, 2027 | Apr 28, 2028 | [[The Art of Machine Learning]] | [[5622]], [[5632]] |
-| Jan 10, 2028 | Mar 3, 2028 | [[UC San Diego: Object Oriented Programming in Java Specialization]] (Java specialization course 4) | [[5018]], [[5028]] |
-| Mar 6, 2028 | Apr 28, 2028 | [[Deep Learning: A Visual Approach]] | [[5642]] |
-| Mar 6, 2028 | Jun 23, 2028 | [[HKUST: Differential Equations for Engineers]] | [[5834]] |
+| Nov 30, 2026 | Jan 10, 2027 | Head start: [5073](https://github.com/mikecgonz/comp-sci/wiki/5073) and [5112](https://github.com/mikecgonz/comp-sci/wiki/5112) open versions (CU-linked account); [The Linux Command Line](https://github.com/mikecgonz/comp-sci/wiki/The-Linux-Command-Line) as reference | Spring 1 '27 |
+| Feb 1, 2027 | Feb 12, 2027 | [The Book of Kubernetes](https://github.com/mikecgonz/comp-sci/wiki/The-Book-of-Kubernetes) (networking chapters) | [5073](https://github.com/mikecgonz/comp-sci/wiki/5073) Week 5, [5083](https://github.com/mikecgonz/comp-sci/wiki/5083) |
+| Mar 8, 2027 | Mar 31, 2027 | [University of Michigan: Python Classes and Inheritance](https://github.com/mikecgonz/comp-sci/wiki/University-of-Michigan%3A-Python-Classes-and-Inheritance) and [Object-Oriented Python](https://github.com/mikecgonz/comp-sci/wiki/Object-Oriented-Python) | OOP foundation for [5414](https://github.com/mikecgonz/comp-sci/wiki/5414), ML, RL |
+| Mar 8, 2027 | Apr 30, 2027 | [CU Boulder: Algorithms for Searching, Sorting, and Indexing](https://github.com/mikecgonz/comp-sci/wiki/CU-Boulder%3A-Algorithms-for-Searching%2C-Sorting%2C-and-Indexing) and [Algorithmic Thinking](https://github.com/mikecgonz/comp-sci/wiki/Algorithmic-Thinking) (selected chapters; C-based) | [5414](https://github.com/mikecgonz/comp-sci/wiki/5414) |
+| May 3, 2027 | Jun 25, 2027 | [CU Boulder: Trees and Graphs: Basics](https://github.com/mikecgonz/comp-sci/wiki/CU-Boulder%3A-Trees-and-Graphs%3A-Basics) and [Data Structures the Fun Way](https://github.com/mikecgonz/comp-sci/wiki/Data-Structures-the-Fun-Way) | [5414](https://github.com/mikecgonz/comp-sci/wiki/5414) |
+| May 3, 2027 | Jun 25, 2027 | Head start: [APPA 5001](https://github.com/mikecgonz/comp-sci/wiki/APPA-5001) open version (CU-linked account) and [Bayesian Statistics the Fun Way](https://github.com/mikecgonz/comp-sci/wiki/Bayesian-Statistics-the-Fun-Way) | [5512](https://github.com/mikecgonz/comp-sci/wiki/5512), [APPA 5001](https://github.com/mikecgonz/comp-sci/wiki/APPA-5001) (Spring 1 '28), ML/AI |
+| Jun 28, 2027 | Oct 15, 2027 | [DeepLearning.AI: Linear Algebra for Machine Learning and Data Science](https://github.com/mikecgonz/comp-sci/wiki/DeepLearning.AI%3A-Linear-Algebra-for-Machine-Learning-and-Data-Science) and [DeepLearning.AI: Calculus for Machine Learning and Data Science](https://github.com/mikecgonz/comp-sci/wiki/DeepLearning.AI%3A-Calculus-for-Machine-Learning-and-Data-Science); [Math for Deep Learning](https://github.com/mikecgonz/comp-sci/wiki/Math-for-Deep-Learning) as reference | [5622](https://github.com/mikecgonz/comp-sci/wiki/5622), [5834](https://github.com/mikecgonz/comp-sci/wiki/5834) |
+| Oct 18, 2027 | Dec 10, 2027 | Optional: [Fluent Python](https://github.com/mikecgonz/comp-sci/wiki/Fluent-Python) (type hints, dataclasses, protocols) | Python depth, ML/RL code |
+| Jan 10, 2028 | Mar 3, 2028 | R basics, plus a skim of [The Art of Machine Learning](https://github.com/mikecgonz/comp-sci/wiki/The-Art-of-Machine-Learning) (R-based) | [APPA 5002](https://github.com/mikecgonz/comp-sci/wiki/APPA-5002), [APPA 5003](https://github.com/mikecgonz/comp-sci/wiki/APPA-5003) |
+| Mar 6, 2028 | Apr 28, 2028 | [Deep Learning: A Visual Approach](https://github.com/mikecgonz/comp-sci/wiki/Deep-Learning%3A-A-Visual-Approach) | [5642](https://github.com/mikecgonz/comp-sci/wiki/5642) |
+| Mar 6, 2028 | Jun 23, 2028 | [HKUST: Differential Equations for Engineers](https://github.com/mikecgonz/comp-sci/wiki/HKUST%3A-Differential-Equations-for-Engineers) | [5834](https://github.com/mikecgonz/comp-sci/wiki/5834) |
 
 **Accounts:** CU Boulder prep courses go in the CU-linked Coursera account (free). Everything else goes in the personal Coursera Plus account.
 **Top three books:** [[The Linux Command Line]], [[Object-Oriented Python]], [[Math for Deep Learning]].
