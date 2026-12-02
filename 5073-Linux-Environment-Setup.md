@@ -24,4 +24,4 @@ cd npp-linux-01-intro
 ``````
 
 # Adjust Vagrantfile Memory Usage
-<img width=“656" height=“418" alt="image" src="https://github.com/user-attachments/assets/5dd96cbf-b5b4-4f20-aa61-4e667bc6ce95" />
+<img width="1312" height="836" alt="image" src="https://github.com/user-attachments/assets/0718dab4-2e04-4d93-ab9c-d8cd1f17f387" />
