@@ -11,8 +11,8 @@ VBoxManage --version
 git --version
 ``````
 
-Vagrant 2.4.9
-7.2.22r175245
+Vagrant 2.4.9\
+7.2.22r175245\
 git version 2.50.1 (Apple Git-155)
 
 # Clone Repo
