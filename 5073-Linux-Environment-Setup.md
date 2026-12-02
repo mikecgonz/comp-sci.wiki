@@ -47,7 +47,7 @@ vagrant ssh
 ``````
 
 # Inside the VM
-`````` powershelgl
+`````` powershell
 docker run hello-world
 containerlab version
 ifconfig
@@ -59,8 +59,20 @@ You’ll get a wall of text and some ascii art logo
 
 # List the repo files
 
-`````` powershelgl
+`````` powershell
 ls /vagrant
 ``````
 
+Might as well pull in week 2 while we’re at it…
+`````` powershell
+cd ~ && git clone https://github.com/eric-keller/npp-linux-02-router.git
+``````
+
 <img width=50% height=50% alt="image" src="https://github.com/user-attachments/assets/7e3fc559-8741-4d1c-a81b-3e80c8e526b5" />
+
+# Close out
+Suspend when done…
+`````` powershell
+exit
+vagrant suspend
+``````
