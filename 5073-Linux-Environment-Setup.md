@@ -1,3 +1,14 @@
+# What’s going to happen here
+
+Relying purely on Claude for this map, because I’m not that creative:
+```
+Your Mac (macOS, Intel)
+ └─ VirtualBox: the hypervisor
+     └─ Ubuntu 22.04 VM: a full Linux computer
+         └─ Docker: containers
+             └─ containerlab: virtual networks built from containers
+```
+
 # Install Virtualbox and Vagrant
 
 `````` powershell
