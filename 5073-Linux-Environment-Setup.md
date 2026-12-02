@@ -24,4 +24,16 @@ cd npp-linux-01-intro
 ``````
 
 # Adjust Vagrantfile Memory Usage
+`````` powershell
+open -e Vagrantfile
+``````
+File opens.
 <img height=50% width=50% src="https://github.com/user-attachments/assets/0718dab4-2e04-4d93-ab9c-d8cd1f17f387" /></img>
+
+Replace vb.cpus with 2 and vb.memory with 4096
+
+Save and then run:
+
+`````` powershelgl
+vagrant up
+``````
