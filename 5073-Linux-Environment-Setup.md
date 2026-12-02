@@ -11,6 +11,10 @@ Your Mac (macOS, Intel)
 
 # Install Virtualbox and Vagrant
 
+We’re running a few installations:
+* Virtualbox is a hypervisor. You’re going to chunk out a piece of your computer and make it look like wholly another computer. Yeah, oversimplification, but I’m tired and this explanation is good enough.
+* Vegrant automates the part of building out the virtual machine (the chunked out piece). You’ll see.
+
 `````` powershell
 brew install --cask virtualbox vagrant
 ``````
@@ -27,6 +31,8 @@ Vagrant 2.4.9\
 git version 2.50.1 (Apple Git-155)
 
 # Clone Repo
+
+Now I’m going to create a directory, switch to it, and then git clone the week 1 repo to a new folder structure. Finally, I’m going to change to the intro directory inside the repo.
 
 `````` powershell
 mkdir -p ~/cu/linux && cd ~/cu/linux
