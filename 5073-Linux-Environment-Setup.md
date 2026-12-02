@@ -56,3 +56,11 @@ nproc
 ``````
 
 You’ll get a wall of text and some ascii art logo
+
+# List the repo files
+
+`````` powershelgl
+ls /vagrant
+``````
+
+<img width=50% height=50% alt="image" src="https://github.com/user-attachments/assets/7e3fc559-8741-4d1c-a81b-3e80c8e526b5" />
