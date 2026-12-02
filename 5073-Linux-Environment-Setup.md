@@ -53,18 +53,31 @@ File opens.
 
 Replace vb.cpus with 2 and vb.memory with 4096. This allocates more cpu and ram to this VM because I have enough to spare. The more I allocate, the more effectively the VM can run.
 
-Save and then run:
+Save.
+
+# Build the VM
+
+Now run:
 
 `````` powershell
 vagrant up
 ``````
-This will take a while.
+This will take a while. It’s doing the following:
+* It’s grabbing ubuntu/jammy64, a prebuilt Ubuntu 22.04 disk image
+* Created the VM in Virtualbox
+* It set up default networking. "VirtualBox puts the VM behind NAT, the way your home router sits in front of your devices. It also forwarded a port on your Mac (2222) to the VM's SSH port (22). That's how vagrant ssh gets in.” <- Claude note
+* Set up SSH keys, so you don’t need a password
+* Shared the project folder into the VM at /vagrant.
 
 # Log-in
 
 `````` powershell
 vagrant ssh
 ``````
+
+This opens a secure shell into the VM. From one on, we’re working in the virtual machine. 
+
+You know this because the prompt becomes `vagrant@ubuntu-jammy:`
 
 # Inside the VM
 `````` powershell
