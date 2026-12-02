@@ -28,6 +28,7 @@ cd npp-linux-01-intro
 open -e Vagrantfile
 ``````
 File opens.
+
 <img height=50% width=50% src="https://github.com/user-attachments/assets/0718dab4-2e04-4d93-ab9c-d8cd1f17f387" /></img>
 
 Replace vb.cpus with 2 and vb.memory with 4096
@@ -37,3 +38,21 @@ Save and then run:
 `````` powershelgl
 vagrant up
 ``````
+This will take a while.
+
+# Log-in
+
+`````` powershell
+vagrant ssh
+``````
+
+# Inside the VM
+`````` powershelgl
+docker run hello-world
+containerlab version
+ifconfig
+free -h
+nproc
+``````
+
+You’ll get a wall of text and some ascii art logo
