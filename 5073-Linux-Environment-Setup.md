@@ -1,5 +1,5 @@
 # Install Virtualbox and Vagrant
 
-`````` bash
+`````` powershell
 brew install --cask virtualbox vagrant
 ``````
