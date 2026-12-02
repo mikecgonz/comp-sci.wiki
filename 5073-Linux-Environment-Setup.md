@@ -88,6 +88,11 @@ free -h
 nproc
 ``````
 
+* Runs a docker “hello world” test
+* Gets the version of containerlab
+* ifconfig "lists the network interfaces with their IP addresses, MAC addresses, and traffic counters.” <- Claude provided this
+* Last two rows show free and allocated memory
+
 You’ll get a wall of text and some ascii art logo
 
 # List the repo files
