@@ -114,3 +114,10 @@ Suspend when done…
 exit
 vagrant suspend
 ``````
+
+# Restart
+When you need to restart the virtual machine, just enter:
+
+`````` powershell
+vagrant resume
+``````
