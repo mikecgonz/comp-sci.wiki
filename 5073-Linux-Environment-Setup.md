@@ -71,6 +71,8 @@ This will take a while. It’s doing the following:
 
 # Log-in
 
+Mobaxterm is Windows-only; won’t work on a Mac. You can use the Mac terminal instead directly to get to 127.0.0.1, port 2222. If you need a gui, you can install XQuartz and call it with `vagrant ssh -- -X`
+
 `````` powershell
 vagrant ssh
 ``````
