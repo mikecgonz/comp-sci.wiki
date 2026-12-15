@@ -6,6 +6,8 @@ This the University of Colorado Boulder program for Master of Science in Compute
 
 The following is a crosswalk of courses you might see as a BS in Computer Science in a really reputable university, just to illustrate what the BS-to-MS crowd advantages are.
 
+| Course | Universities | Coursera Equivalent |
+| --- | ---| --- |
 
 
 
