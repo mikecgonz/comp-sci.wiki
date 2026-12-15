@@ -1,5 +1,8 @@
 Core summary page for University of Colorado Boulder's MS in Computer Science program.
 
+# FAQ
+* [[Non-CS going into MSCS]]
+
 ## Timeline at a Glance
 
 - **Started:** Fall 2 2026 (Nov 22 – Dec 11) with [[5063]]. Complete, A (97.94%).
