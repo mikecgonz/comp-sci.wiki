@@ -10,7 +10,7 @@ The following are mandatory courses you’d usually take if you were getting a B
 
 | Course | Universities | Basic Gist | Coursera Equivalent |
 | --- | ---| --- | --- |
-| Intro to Computer Science | MIT (Python), Stanford (C), Harvard (Python), Yale (Python and C), Case Western (Java), CU Boulder (C++) | Basic programming, OOP, algorithms, data modeling | [Object Oriented Analysis and Design](https://www.coursera.org/organizations/uofc/specializations/object-oriented-analysis-design?authProvider=uofc) |
+| Intro to Computer Science | MIT (Python), Stanford (C), Harvard (Python), Yale (Python and C), Case Western (Java), CU Boulder (C++) | Basic programming, OOP, algorithms, data modeling | [Object Oriented Analysis and Design](https://www.coursera.org/organizations/uofc/specializations/object-oriented-analysis-design?authProvider=uofc) 71 hours |
 | Calculus | Carnegie Mellon | Differential equations, integrals, derivatives | [Expressway to Data Science: Essential Math](https://www.coursera.org/organizations/uofc/specializations/expressway-to-data-science-essential-math?authProvider=uofc) 12 hours |
 | Discrete Math | MIT, Harvard, Yale, Case Western | Sets, relations, combinations | [Introduction to Discrete Math for Computer Science](https://www.coursera.org/specializations/discrete-mathematics) 116 hours |
 | Linear Algebra | MIT, Harvard, Yale, Carnegie Mellon | Vectors, matrices, determinants, eigenvalues | [Linear Algebra from Elementary to Advanced](https://www.coursera.org/specializations/linear-algebra-elementary-to-advanced) 34 hours |
