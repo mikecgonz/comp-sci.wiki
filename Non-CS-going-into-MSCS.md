@@ -14,7 +14,7 @@ The following is a crosswalk of courses you might see as a BS in Computer Scienc
 | Linear Algebra | MIT, Harvard, Yale, Carnegie Mellon | Vectors, matrices, determinants, eigenvalues | |
 | Statistics and Probability | MIT, Harvard, Carnegie Mellon | Central limit theorem, Bayesian statistics, confidence intervals | |
 | Programming | MIT, Harvard, Yale, Carnegie Mellon, Case Western, CU Boulder | Data types, recursion, software engineering, programming paradigms | |
-| Algorithms | MIT, Stanford, Harvard, Yale, Carnegie Mellon, Case Western, CU Boulder | Modeling computational problems | |
+| Algorithms | MIT, Stanford, Harvard, Yale, Carnegie Mellon, Case Western, CU Boulder | Modeling computational problems | [Foundations of Data Systems and Algorithms](https://www.coursera.org/organizations/uofc/specializations/boulder-data-structures-algorithms?authProvider=uofc) |
 | Computing Structures | MIT, Stanford, Carnegie Mellon, Case Western, CU Boulder | Circuits, instruction set abstraction, processor implementations, virtual memory | |
 | Software Development | MIT, Stanford, CU Boulder | Testing, OOP, concurrent programming | |
 | Databases | MIT, CU Boulder | Database design, data structures, querying, transactions | |
