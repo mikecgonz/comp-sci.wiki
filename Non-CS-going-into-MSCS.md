@@ -4,7 +4,7 @@ This the University of Colorado Boulder program for Master of Science in Compute
 
 # Crosswalk
 
-The following is a crosswalk of courses you might see as a BS in Computer Science in a really reputable university, just to illustrate what the BS-to-MS crowd advantages are. I included some top ranked national universities, along with CU Boulder. Note that I limited a lot of this to core courses, since most people don’t take every elective.
+The following is a crosswalk of courses you might see as a BS in Computer Science in a really reputable university, just to illustrate what the BS-to-MS crowd advantages are. I included some top ranked national universities, along with CU Boulder. Note that I limited a lot of this to core courses because they’re unavoidable.
 
 | Course | Universities | Basic Gist | Coursera Equivalent |
 | --- | ---| --- | --- |
