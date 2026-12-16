@@ -4,20 +4,23 @@ This the University of Colorado Boulder program for Master of Science in Compute
 
 # Crosswalk
 
-The following is a crosswalk of courses you might see as a BS in Computer Science in a really reputable university, just to illustrate what the BS-to-MS crowd advantages are.
+The following is a crosswalk of courses you might see as a BS in Computer Science in a really reputable university, just to illustrate what the BS-to-MS crowd advantages are. Note that I limited a lot of this to core courses, since most people don’t take every elective.
 
 | Course | Universities | Basic Gist | Coursera Equivalent |
 | --- | ---| --- | --- |
-| Intro to Computer Science | MIT | Basic Python, OOP, algorithms, data modeling | |
-| Discrete Math | MIT | Sets, relations, combinations | |
-| Linear Algebra | MIT | Vectors, matrices, determinants, eigenvalues | |
-| Statistics | MIT | Central limit theorem, Bayesian statistics, confidence intervals | |
-| Programming | MIT | Data types, recursion, software engineering | |
-| Algorithms | MIT | Modeling computational problems | |
-| Computing Structures | MIT | Circuits, instruction set abstraction, processor implementations, virtual memory | |
-| Software Development | MIT | Testing, OOP, concurrent programming | |
+| Intro to Computer Science | MIT (Python), Stanford (C), Harvard (Python), Yale (Python and C) | Basic programming, OOP, algorithms, data modeling | |
+| Calculus | Carnegie Mellon | Differential equations, integrals, derivatives | |
+| Discrete Math | MIT, Harvard, Yale | Sets, relations, combinations | |
+| Linear Algebra | MIT, Harvard, Yale, Carnegie Mellon | Vectors, matrices, determinants, eigenvalues | |
+| Statistics and Probability | MIT, Harvard, Carnegie Mellon | Central limit theorem, Bayesian statistics, confidence intervals | |
+| Programming | MIT, Harvard, Yale, Carnegie Mellon | Data types, recursion, software engineering, programming paradigms | |
+| Algorithms | MIT, Stanford, Harvard, Yale, Carnegie Mellon | Modeling computational problems | |
+| Computing Structures | MIT, Stanford, Carnegie Mellon | Circuits, instruction set abstraction, processor implementations, virtual memory | |
+| Software Development | MIT, Stanford | Testing, OOP, concurrent programming | |
 | Databases | MIT | Database and schema design, querying, transactions, semistructured data | |
 
-Sources: [MIT](https://computing.mit.edu/computing-ai-education/undergraduate-programs/)
+Sources: 
+* [MIT](https://computing.mit.edu/computing-ai-education/undergraduate-programs/)
+* [Stanford](https://bulletin.stanford.edu/programs/undergraduate/computer-science/bachelor-of-science)
 
 Not crazy, right?
