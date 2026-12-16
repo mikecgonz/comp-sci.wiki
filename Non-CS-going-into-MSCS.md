@@ -15,8 +15,8 @@ The following is a crosswalk of courses you might see as a BS in Computer Scienc
 | Programming | MIT | Data types, recursion, software engineering | |
 | Algorithms | MIT | Modeling computational problems | |
 | Computing Structures | MIT | Circuits, instruction set abstraction, processor implementations, virtual memory | |
-| | | | |
-| | | | |
+| Software Development | MIT | Testing, OOP, concurrent programming | |
+| Databases | MIT | Database and schema design, querying, transactions, semistructured data | |
 
 Sources: [MIT](https://computing.mit.edu/computing-ai-education/undergraduate-programs/)
 
