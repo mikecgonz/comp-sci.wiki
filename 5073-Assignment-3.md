@@ -1,18 +1,15 @@
 1. Why would you want to filter traffic?
-   * NO To ensure adherence to best practices in Internet routing
-   * NO TO ensure priority traffic
+   * To keep traffic from reaching end host applications and overwhelming them
 2. When doing address translation for the purposes of port forwarding, which field(s) need to get modified on the ingress direction.  Select all that apply.
-   * NO Source ones
+   * Destination IP Address
 3. What table is used for the following command: iptables -A FORWARD -m state --state ESTABLISHED,RELATED -j ACCEPT
-   * NO nat
-   * NO it does not target a table
+   * Filter
 4. In a practice exercise, we ran a command, 'iptables -t nat -A PREROUTING -d 111.111.0.1 -p tcp --dport 1000 -j DNAT --to-destination 10.10.0.2'.  What is this doing?
    * For ingress traffic destined to the public facing IP address of the gateway (111.111.0.1), it translates the destination to 10.10.0.2, a private IP address of an internal host.
 5. Round robin is an example load balancing scheduling algorithm (choosing a backend server).  It can ensure the load on each server is roughly the same, assuming which of the following.
    * Each request takes roughly the same amount of processing to handle.
 6. In the command 'ipvsadm -A -t 207.175.44.110:80 -s rr', which of the following best describes what it is doing?
-   * NO Adding a backend server to the service running at IP address 207.175.44.110 port 80, and add it to the round robin scheduler.
-   * NO Adding a backend server with IP address 207.175.44.110 to all traffic destined to port 80, and add it to the round robin scheduler.
+   * Adding a TCP service at IP address 207.175.44.110 port 80, and will select a backend server in a round robin manner.
 7. In the context of quality of service, which of the following best defines shaping.
    * Ensuring a given class of traffic conforms to desired properties such as rates
 8. In the context of quality of service, which of the following best defines scheduling.
