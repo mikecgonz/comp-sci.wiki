@@ -20,7 +20,7 @@ The following are mandatory courses you’d usually take if you were getting a B
 | Programming | MIT, Harvard, Yale, Carnegie Mellon, Case Western, CU Boulder | Data types, recursion, software engineering, programming paradigms | [Object Oriented Analysis and Design](https://www.coursera.org/organizations/uofc/specializations/object-oriented-analysis-design?authProvider=uofc) 71 hours |
 | Algorithms | MIT, Stanford, Harvard, Yale, Carnegie Mellon, Case Western, CU Boulder | Modeling computational problems | [Foundations of Data Systems and Algorithms](https://www.coursera.org/organizations/uofc/specializations/boulder-data-structures-algorithms?authProvider=uofc) First 70 hours are suggested by CU Boulder |
 | Computing Structures | MIT, Stanford, Carnegie Mellon, Case Western, CU Boulder | Circuits, instruction set abstraction, processor implementations, virtual memory | [Computer Architecture](https://www.coursera.org/learn/comparch) 40 hours |
-| Software Development | MIT, Stanford, CU Boulder | Testing, OOP, concurrent programming | [IBM Full Stack Software Developer](https://www.coursera.org/professional-certificates/ibm-full-stack-cloud-developer) hundreds of hours... |
+| Software Development | MIT, Stanford, CU Boulder | Testing, OOP, concurrent programming | |
 | Databases | MIT, CU Boulder | Database design, data structures, querying, transactions | [Database Management Essentials](https://www.coursera.org/learn/database-management) 118 hours |
 
 When I pieced together my Coursera resources, I preferenced CU Boulder courses, but used free stuff (for CU Boulder students) when I couldn’t find anything.
