@@ -8,14 +8,14 @@ The following is a crosswalk of courses you might see as a BS in Computer Scienc
 
 | Course | Universities | Basic Gist | Coursera Equivalent |
 | --- | ---| --- | --- |
-| Intro to Computer Science | MIT (Python), Stanford (C), Harvard (Python), Yale (Python and C), CU Boulder (C++) | Basic programming, OOP, algorithms, data modeling | |
+| Intro to Computer Science | MIT (Python), Stanford (C), Harvard (Python), Yale (Python and C), Case Western (Java), CU Boulder (C++) | Basic programming, OOP, algorithms, data modeling | |
 | Calculus | Carnegie Mellon | Differential equations, integrals, derivatives | |
-| Discrete Math | MIT, Harvard, Yale | Sets, relations, combinations | |
+| Discrete Math | MIT, Harvard, Yale, Case Western | Sets, relations, combinations | |
 | Linear Algebra | MIT, Harvard, Yale, Carnegie Mellon | Vectors, matrices, determinants, eigenvalues | |
 | Statistics and Probability | MIT, Harvard, Carnegie Mellon | Central limit theorem, Bayesian statistics, confidence intervals | |
-| Programming | MIT, Harvard, Yale, Carnegie Mellon, CU Boulder | Data types, recursion, software engineering, programming paradigms | |
-| Algorithms | MIT, Stanford, Harvard, Yale, Carnegie Mellon, CU Boulder | Modeling computational problems | |
-| Computing Structures | MIT, Stanford, Carnegie Mellon, CU Boulder | Circuits, instruction set abstraction, processor implementations, virtual memory | |
+| Programming | MIT, Harvard, Yale, Carnegie Mellon, Case Western, CU Boulder | Data types, recursion, software engineering, programming paradigms | |
+| Algorithms | MIT, Stanford, Harvard, Yale, Carnegie Mellon, Case Western, CU Boulder | Modeling computational problems | |
+| Computing Structures | MIT, Stanford, Carnegie Mellon, Case Western, CU Boulder | Circuits, instruction set abstraction, processor implementations, virtual memory | |
 | Software Development | MIT, Stanford, CU Boulder | Testing, OOP, concurrent programming | |
 | Databases | MIT, CU Boulder | Database design, data structures, querying, transactions | |
 
