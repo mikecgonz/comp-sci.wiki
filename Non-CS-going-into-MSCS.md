@@ -8,7 +8,7 @@ The following is a crosswalk of courses you might see as a BS in Computer Scienc
 
 | Course | Universities | Basic Gist | Coursera Equivalent |
 | --- | ---| --- | --- |
-| Intro to Computer Science | MIT (Python), Stanford (C), Harvard (Python), Yale (Python and C), Case Western (Java), CU Boulder (C++) | Basic programming, OOP, algorithms, data modeling | |
+| Intro to Computer Science | MIT (Python), Stanford (C), Harvard (Python), Yale (Python and C), Case Western (Java), CU Boulder (C++) | Basic programming, OOP, algorithms, data modeling | [Object Oriented Analysis and Design](https://www.coursera.org/organizations/uofc/specializations/object-oriented-analysis-design?authProvider=uofc) |
 | Calculus | Carnegie Mellon | Differential equations, integrals, derivatives | |
 | Discrete Math | MIT, Harvard, Yale, Case Western | Sets, relations, combinations | |
 | Linear Algebra | MIT, Harvard, Yale, Carnegie Mellon | Vectors, matrices, determinants, eigenvalues | |
