@@ -4,20 +4,20 @@ This the University of Colorado Boulder program for Master of Science in Compute
 
 # Crosswalk
 
-The following is a crosswalk of courses you might see as a BS in Computer Science in a really reputable university, just to illustrate what the BS-to-MS crowd advantages are. Note that I limited a lot of this to core courses, since most people don’t take every elective.
+The following is a crosswalk of courses you might see as a BS in Computer Science in a really reputable university, just to illustrate what the BS-to-MS crowd advantages are. I included some top ranked national universities, along with CU Boulder. Note that I limited a lot of this to core courses, since most people don’t take every elective.
 
 | Course | Universities | Basic Gist | Coursera Equivalent |
 | --- | ---| --- | --- |
-| Intro to Computer Science | MIT (Python), Stanford (C), Harvard (Python), Yale (Python and C) | Basic programming, OOP, algorithms, data modeling | |
+| Intro to Computer Science | MIT (Python), Stanford (C), Harvard (Python), Yale (Python and C), CU Boulder (C++) | Basic programming, OOP, algorithms, data modeling | |
 | Calculus | Carnegie Mellon | Differential equations, integrals, derivatives | |
 | Discrete Math | MIT, Harvard, Yale | Sets, relations, combinations | |
 | Linear Algebra | MIT, Harvard, Yale, Carnegie Mellon | Vectors, matrices, determinants, eigenvalues | |
 | Statistics and Probability | MIT, Harvard, Carnegie Mellon | Central limit theorem, Bayesian statistics, confidence intervals | |
-| Programming | MIT, Harvard, Yale, Carnegie Mellon | Data types, recursion, software engineering, programming paradigms | |
-| Algorithms | MIT, Stanford, Harvard, Yale, Carnegie Mellon | Modeling computational problems | |
-| Computing Structures | MIT, Stanford, Carnegie Mellon | Circuits, instruction set abstraction, processor implementations, virtual memory | |
-| Software Development | MIT, Stanford | Testing, OOP, concurrent programming | |
-| Databases | MIT | Database and schema design, querying, transactions, semistructured data | |
+| Programming | MIT, Harvard, Yale, Carnegie Mellon, CU Boulder | Data types, recursion, software engineering, programming paradigms | |
+| Algorithms | MIT, Stanford, Harvard, Yale, Carnegie Mellon, CU Boulder | Modeling computational problems | |
+| Computing Structures | MIT, Stanford, Carnegie Mellon, CU Boulder | Circuits, instruction set abstraction, processor implementations, virtual memory | |
+| Software Development | MIT, Stanford, CU Boulder | Testing, OOP, concurrent programming | |
+| Databases | MIT, CU Boulder | Database design, data structures, querying, transactions | |
 
 Sources: 
 * [MIT](https://computing.mit.edu/computing-ai-education/undergraduate-programs/)
