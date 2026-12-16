@@ -10,7 +10,7 @@ The following is a crosswalk of courses you might see as a BS in Computer Scienc
 | --- | ---| --- | --- |
 | Intro to Computer Science | MIT (Python), Stanford (C), Harvard (Python), Yale (Python and C), Case Western (Java), CU Boulder (C++) | Basic programming, OOP, algorithms, data modeling | [Object Oriented Analysis and Design](https://www.coursera.org/organizations/uofc/specializations/object-oriented-analysis-design?authProvider=uofc) |
 | Calculus | Carnegie Mellon | Differential equations, integrals, derivatives | [Expressway to Data Science: Essential Math](https://www.coursera.org/organizations/uofc/specializations/expressway-to-data-science-essential-math?authProvider=uofc) |
-| Discrete Math | MIT, Harvard, Yale, Case Western | Sets, relations, combinations | |
+| Discrete Math | MIT, Harvard, Yale, Case Western | Sets, relations, combinations | [Introduction to Discrete Math for Computer Science](https://www.coursera.org/specializations/discrete-mathematics) 116 hours |
 | Linear Algebra | MIT, Harvard, Yale, Carnegie Mellon | Vectors, matrices, determinants, eigenvalues | [Linear Algebra from Elementary to Advanced](https://www.coursera.org/specializations/linear-algebra-elementary-to-advanced) 34 hours |
 | Statistics and Probability | MIT, Harvard, Carnegie Mellon | Central limit theorem, Bayesian statistics, confidence intervals | [Foundations of Probability and Statistics](https://www.coursera.org/organizations/uofc/specializations/foundations-probability-statistics?authProvider=uofc) |
 | Programming | MIT, Harvard, Yale, Carnegie Mellon, Case Western, CU Boulder | Data types, recursion, software engineering, programming paradigms | |
