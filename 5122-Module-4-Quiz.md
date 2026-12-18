@@ -5,7 +5,7 @@
 3. You deploy step-by-step reasoning for financial calculations. You notice that arithmetic errors decrease, but occasional inconsistencies remain in the final totals. What is the most appropriate next intervention?
    * Add a self-critique or verification pass after the solution
 4. You ask an AI to generate a list of dinner ideas based on ingredients you already have. Which reasoning path is least appropriate?
-   * Not any approach or direct answer
+   * Self critique and revision
 5. A learner observes that a response with self-critique appears "smarter" than a direct answer. Which explanation best aligns with course concepts?
    * Structured reasoning exposed more intermediate steps
 6. Even after adding step-by-step reasoning and self-critique, the model produces an answer based on incorrect factual premises. What is the most accurate conclusion?
