@@ -2,6 +2,12 @@ Core summary page for University of Colorado Boulder's MS in Computer Science pr
 
 # FAQ
 * [[Non-CS going into MSCS]]
+* [[Linear Algebra]]
+* [[Trigonometry]]
+* [[Precalculus]]
+* [[Calculus I - Derivatives]]
+* [[Calculus II - Integrals]]
+* [[Calculus III - Multivariable Calculus]]
 
 ## Timeline at a Glance
 
