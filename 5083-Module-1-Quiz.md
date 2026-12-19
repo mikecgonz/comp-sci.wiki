@@ -5,6 +5,7 @@
 2. Which of the following is a problem that virtualization help solve?
    * Applications having conflicting dependencies.
    * Applications requiring different Operating Systems
+   * Underutilization of bare metal servers.
 3. Which of the following are true about VL2?
    * Assumes a Clos topology for the network
    * Uses Valiant Load Balancing 
