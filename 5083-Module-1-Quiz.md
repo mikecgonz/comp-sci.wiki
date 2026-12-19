@@ -4,11 +4,12 @@
    * Illusion of Infinite Computing Resources
 2. Which of the following is a problem that virtualization help solve?
    * Applications having conflicting dependencies.
+   * Applications requiring different Operating Systems
 3. Which of the following are true about VL2?
    * Assumes a Clos topology for the network
    * Uses Valiant Load Balancing 
 4. What property is central to Valiant Load Balancing working in VL2?
-   * Not equal size traffic flows
+   * Randomness
 5. Terraform is a tool which follows what style or programming?
    * Declarative
 6. Which of the following steps are needed to provision infrastructure on Google Cloud using Terraform?
