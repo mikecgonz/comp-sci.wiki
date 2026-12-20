@@ -9,8 +9,12 @@ Core summary page for University of Colorado Boulder's MS in Computer Science pr
 * [[Calculus I - Derivatives]]
 * [[Linear Algebra]]
 * [[Calculus II - Integrals]]
+* [[Optimization]]
 * [[Calculus III - Multivariable Calculus]]
+* [[Abstract Algebra]]
+* [[Information Theory]]
 * [[Differential Equations]]
+* [[Temporal Logic and Formal Verification]]
 
 ## Timeline at a Glance
 
